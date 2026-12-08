@@ -1,6 +1,6 @@
 # QHora-CLI
 
-[繁體中文](README.md)
+[简体中文](README.zh-Hans.md) | [繁體中文](README.md)
 
 QHora-CLI is a read-only command-line interface and stdio MCP server for QHora-301W routers. It combines the QuRouter Web API, a fixed set of SSH diagnostics, and Uptime Kuma's published Status Page API. Run it on a trusted management host or NAS; do not install it into router firmware.
 

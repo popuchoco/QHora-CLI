@@ -1,6 +1,6 @@
 # QHora-CLI
 
-[English](README.en.md)
+[简体中文](README.zh-Hans.md) | [English](README.en.md)
 
 QHora-CLI 是供 QHora-301W 使用的唯讀 CLI 與 stdio MCP Server。它把 QuRouter Web API、固定 SSH 診斷命令與 Uptime Kuma 公開 Status Page 整合到同一組指令與 MCP tools。程式應執行在可信任的管理主機或 NAS；不安裝到路由器韌體中。
 
